@@ -9,17 +9,17 @@ export const ptBr = {
     infrastructure: 'Infraestrutura',
     publications: 'Publicações',
     about: 'Sobre',
-    cta: 'Testar App'
+    cta: 'Chamar no WhatsApp'
   },
 
   // ═══ Hero ═══
   hero: {
-    badge: 'Monitoramento em Tempo Real',
+    badge: 'Gratuito, pelo WhatsApp',
     titleLight: 'O Futuro é',
     titleGreen: 'Verde',
     titleEnd: 'e Conectado',
     subtitle: 'Inteligência artificial via WhatsApp para monitorar a saúde do seu pasto com dados de satélite e conhecimento de campo. Ciência aberta, gratuita e feita no Brasil.',
-    cta: 'Testar o Pasto Legal',
+    cta: 'Chamar no WhatsApp',
     ctaSecondary: 'Como funciona'
   },
 
@@ -40,7 +40,7 @@ export const ptBr = {
     cards: [
       {
         title: 'Dados de Satélite',
-        desc: 'Múltiplas Bases de Dados Integramos dados do Mapbiomas, Global Pasture Watch e Global Methane Hub, entre outros, para monitorar a saúde do pasto.',
+        desc: 'Integramos dados do MapBiomas, do Global Pasture Watch e do Global Methane Hub, entre outros, para acompanhar a saúde do pasto.',
         reveal: '→ NDVI, EVI e índices de biomassa processados automaticamente.'
       },
       {
@@ -51,7 +51,7 @@ export const ptBr = {
       {
         title: 'Pecuária Regenerativa',
         desc: 'Práticas que recuperam o solo e aumentam a produtividade de forma sustentável.',
-        reveal: '→ Recomendações personalizadas por bioma e tipo de solo.'
+        reveal: '→ Sugestões de manejo para recuperar e conservar o pasto.'
       },
       {
         title: 'WhatsApp Nativo',
@@ -109,7 +109,7 @@ export const ptBr = {
     tag: 'Infraestrutura',
     title: 'Arquitetura Geral',
     titleHighlight: 'do serviço',
-    subtitle: 'Sistema multi-agentes de IA integrando dados geoespaciais, climáticos e práticas agropecuárias em tempo real.',
+    subtitle: 'Inteligência artificial que junta dados de satélite, clima e práticas de manejo para responder ao produtor.',
     entryLabels: {
       textLocation: 'Localização',
       audio: 'Áudio',
@@ -123,11 +123,11 @@ export const ptBr = {
       { name: 'INPE / CEMPA-Cerrado', desc: 'Dados agrometeorológicos, alertas climáticos' }
     ],
     motors: [
-      { name: 'Gemini 2.5 Flash', desc: 'Motor de processamento IA' },
+      { name: 'Modelo de linguagem', desc: 'Entende e responde as mensagens' },
       { name: 'Motor geográfico', desc: 'Motor de processamento geográfico' },
       { name: 'Banco de dados', desc: 'Banco de dados de usuários' }
     ],
-    agentsLabel: 'Sistema multi-agentes IA'
+    agentsLabel: 'Fontes de dados'
   },
 
   // ═══ Partners Section ═══
@@ -143,7 +143,7 @@ export const ptBr = {
     columns: {
       platform: {
         title: 'Plataforma',
-        whatsapp: 'WhatsApp Bot',
+        whatsapp: 'WhatsApp',
         docs: 'Documentação',
         api: 'API',
         status: 'Status'
@@ -426,7 +426,7 @@ export const ptBr = {
       steps: [
         { number: '01', title: 'Envio da localização', desc: 'O usuário envia a localização ou CAR da propriedade.' },
         { number: '02', title: 'Recuperação dos limites', desc: 'O Pasto Legal busca e recupera os limites da propriedade na base do Cadastro Ambiental Rural.' },
-        { number: '03', title: 'Análise de Pastagem', desc: 'Com base nos dados do Mapa de Pastagens do Mapbiomas e nos dados do Global Pasture Watch, é gerada uma análise inicial de vigor.' },
+        { number: '03', title: 'Análise de Pastagem', desc: 'Com base nos dados do Mapa de Pastagens do Mapbiomas e nos dados do Global Pasture Watch, é gerada uma análise inicial do pasto.' },
         { number: '04', title: 'Inteligência', desc: 'A partir de perguntas e interação com o usuário, novas análises são geradas.' },
         { number: '05', title: 'Entrega', desc: 'Em áudio ou texto, sempre em linguagem acessível, o Pasto Legal propõe formas de melhorar a qualidade de pastagem.' }
       ]
@@ -483,7 +483,7 @@ export const ptBr = {
     tech: {
       tag: 'Tecnologia',
       title: 'Ciência aberta e reproduzível',
-      desc: 'Todo o código do Pasto Legal é distribuído sob licença MIT. Transparência e reprodutibilidade são pilares do projeto.'
+      desc: 'O código do Pasto Legal é aberto e está publicado no GitHub. Transparência e reprodutibilidade são pilares do projeto.'
     },
     contact: {
       tag: 'Contato',
