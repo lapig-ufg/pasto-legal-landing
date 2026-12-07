@@ -13,40 +13,26 @@ import { I18nService } from '../../i18n/i18n.service';
           @switch (screen()) {
             @case ('chat') {
               <div class="whatsapp-header">
-                <div class="wa-avatar">PL</div>
+                <img class="wa-avatar" src="pasto_legal_vetor.svg" alt="" />
                 <div>
-                  <div class="wa-name">Pasto Legal IA</div>
+                  <div class="wa-name">Pasto Legal</div>
                   <div class="wa-status">online</div>
                 </div>
               </div>
               <div class="whatsapp-chat">
+                @let chat = i18n.t().features.phoneMockup.chat;
                 <div class="msg sent" style="animation-delay: 0.4s">
-                  <span class="whitespace-pre-wrap">&#x1F4CD; {{ i18n.t().features.phoneMockup.chat.msg1 }}</span>
-                  <div class="msg-time">10:32</div>
+                  <span>{{ chat.ask }}</span>
+                  <div class="msg-time">08:15</div>
                 </div>
-                <div class="msg received" style="animation-delay: 1.0s">
-                  <span class="whitespace-pre-wrap">&#x2705; {{ i18n.t().features.phoneMockup.chat.msg2 }}</span>
-                  <div class="msg-time">10:32</div>
+                <div class="msg received msg-mapa" style="animation-delay: 1.0s">
+                  <img class="mapa-real" src="fotos/mapa-biomassa-tailandia.webp" width="520" height="492" [alt]="chat.mapAlt" />
+                  <div class="msg-time">08:15</div>
                 </div>
                 <div class="msg received" style="animation-delay: 1.6s">
-                  <span class="whitespace-pre-wrap">&#x1F4CA; {{ i18n.t().features.phoneMockup.chat.msg3 }}</span>
-                  <div class="biomass-chart">
-                    <div class="chart-bar" style="left:8%;height:35%"></div>
-                    <div class="chart-bar" style="left:22%;height:50%"></div>
-                    <div class="chart-bar" style="left:36%;height:45%"></div>
-                    <div class="chart-bar" style="left:50%;height:70%"></div>
-                    <div class="chart-bar" style="left:64%;height:65%"></div>
-                    <div class="chart-bar" style="left:78%;height:85%"></div>
-                  </div>
-                  <div class="msg-time">10:33</div>
-                </div>
-                <div class="msg received" style="animation-delay: 2.2s">
-                  <span class="whitespace-pre-wrap">&#x1F7E2; {{ i18n.t().features.phoneMockup.chat.msg4 }}</span>
-                  <div class="msg-time">10:33</div>
-                </div>
-                <div class="msg sent" style="animation-delay: 2.8s">
-                  <span class="whitespace-pre-wrap">&#x1F3A4; {{ i18n.t().features.phoneMockup.chat.msg5 }}</span>
-                  <div class="msg-time">10:34</div>
+                  <p>{{ chat.replyStart }}<strong>{{ chat.farm }}</strong>{{ chat.replyMiddle }}<strong>{{ chat.month }}</strong>{{ chat.replyEnd }}</p>
+                  <p class="mt-1.5">{{ chat.explain }}</p>
+                  <div class="msg-time">08:16</div>
                 </div>
               </div>
             }
@@ -136,6 +122,16 @@ import { I18nService } from '../../i18n/i18n.service';
       font-size: 0.7rem;
       font-weight: 800;
       color: var(--color-cta-text);
+      object-fit: contain;
+      padding: 3px;
+      background: #FFFFFF;
+    }
+    .msg-mapa { padding: 0.3rem; }
+    .mapa-real {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
     }
     .wa-name { font-size: 0.85rem; font-weight: 600; color: #fff; }
     .wa-status { font-size: 0.65rem; color: rgba(255,255,255,0.85); }

@@ -82,14 +82,18 @@ export const en: Translations = {
     ],
     phoneMockup: {
       chat: {
-        msg1: 'Location sent: Fazenda São Jorge, GO',
-        msg2: 'Location received! Analyzing Sentinel-2 data for your area...',
-        msg3: 'Biomass Report — Last 30 days:',
-        msg4: 'Biomass rising: +22% last month. Your pasture is healthy!',
-        msg5: 'What about degradation in the north area?'
+        // Real chat with Pasto Legal, August 2026 (excerpt, translated from Portuguese)
+        ask: 'I want to see the map',
+        mapAlt: 'Biomass map of Fazenda Tailândia, August 2026, built from satellite images. Dark green areas have more dry matter; light and reddish areas, less.',
+        replyStart: 'All set! Here is the dry matter (biomass) map of ',
+        farm: 'Fazenda Tailândia',
+        replyMiddle: ' for the reference month of ',
+        month: 'August 2026',
+        replyEnd: ' (most recent period available).',
+        explain: 'Darker green areas show higher biomass, while lighter and reddish tones show where dry matter is lower.'
       },
       location: {
-        bubble: 'Fazenda São Jorge'
+        bubble: 'Fazenda Tailândia'
       },
       scanner: {
         label: 'ANALYZING COVERAGE...'

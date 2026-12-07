@@ -85,14 +85,18 @@ export const ptBr = {
     ],
     phoneMockup: {
       chat: {
-        msg1: 'Localização enviada: Fazenda São Jorge, GO',
-        msg2: 'Localização recebida! Analisando dados Sentinel-2 da sua área...',
-        msg3: 'Relatório de Biomassa — Últimos 30 dias:',
-        msg4: 'Biomassa em alta: +22% no último mês. Seu pasto está saudável!',
-        msg5: 'E a degradação na área norte?'
+        // Conversa real com o Pasto Legal, agosto de 2026 (trecho, texto sem alteração)
+        ask: 'Quero ver o mapa',
+        mapAlt: 'Mapa de biomassa da Fazenda Tailândia, agosto de 2026, feito com imagens de satélite. Áreas em verde-escuro têm mais matéria seca; áreas claras e avermelhadas, menos.',
+        replyStart: 'Prontinho! Aqui está o mapa de matéria seca (biomassa) da ',
+        farm: 'Fazenda Tailândia',
+        replyMiddle: ' para o mês de referência de ',
+        month: 'agosto de 2026',
+        replyEnd: ' (período mais recente disponível).',
+        explain: 'As áreas em tons de verde mais escuro indicam maior concentração de biomassa, enquanto os tons mais claros e avermelhados mostram onde o volume de matéria seca está mais baixo.'
       },
       location: {
-        bubble: 'Fazenda São Jorge'
+        bubble: 'Fazenda Tailândia'
       },
       scanner: {
         label: 'ANALISANDO COBERTURA...'

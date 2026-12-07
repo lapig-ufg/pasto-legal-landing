@@ -15,6 +15,7 @@
   --color-cta-bg: #2DAD56;
   --color-cta-text: #1a252f;
   --color-cta-glow: rgba(45, 173, 86, 0.4);
+  --color-cta-hover: #FFFFFF;
   --font-family-heading: 'Montserrat', sans-serif;
   --font-family-mono: 'JetBrains Mono', monospace;
 
@@ -62,6 +63,7 @@ html[data-theme="light"] {
   --color-cta-bg: #226309;
   --color-cta-text: #ffffff;
   --color-cta-glow: rgba(34, 99, 9, 0.3);
+  --color-cta-hover: #183F07;
   --color-glass-bg: rgba(0, 0, 0, 0.04);
   --color-glass-border: rgba(0, 0, 0, 0.12);
   --color-glass-bg-light: rgba(0, 0, 0, 0.04);

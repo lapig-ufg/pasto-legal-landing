@@ -25,6 +25,11 @@ import { Component, ChangeDetectionStrategy, input } from '@angular/core';
     .logo-wrapper { display: inline-flex; align-items: center; }
     .logo-img { display: block; width: auto; }
 
+    /* No celular a logo horizontal ocupava 206 px e encostava nos botões do topo */
+    @media (max-width: 639px) {
+      .logo-img { height: 40px; }
+    }
+
     /* Modo escuro (padrão): mostra versão dark, esconde light */
     .logo-dark  { display: block; }
     .logo-light { display: none; }
