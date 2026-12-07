@@ -206,8 +206,8 @@ interface Publication {
     .filter-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1.2px; color: var(--color-text-faint); font-weight: 600; white-space: nowrap; }
     .chip { padding: 0.3rem 0.75rem; border-radius: 100px; font-size: 0.75rem; font-weight: 500; cursor: pointer; transition: all 0.2s; background: transparent; border: 1px solid var(--color-border-subtle); color: var(--color-text-dim); }
     .chip:hover { border-color: var(--color-verde-bio); color: var(--color-verde-bio); }
-    .chip-active { background: var(--color-verde-bio); border-color: var(--color-verde-bio); color: #fff; }
-    .chip-active:hover { color: #fff; filter: brightness(1.1); }
+    .chip-active { background: var(--color-verde-bio); border-color: var(--color-verde-bio); color: var(--color-cta-text); }
+    .chip-active:hover { color: var(--color-cta-text); filter: brightness(1.1); }
     .pub-timeline { position: relative; padding-left: 2.5rem; }
     .pub-timeline::before { content: ''; position: absolute; left: 0.85rem; top: 0; bottom: 0; width: 1px; background: linear-gradient(to bottom, transparent, var(--color-glass-border) 2rem, var(--color-glass-border) calc(100% - 2rem), transparent); }
     .pub-card { position: relative; margin-bottom: 1.25rem; opacity: 0; animation: card-enter 0.5s ease-out forwards; }
@@ -264,7 +264,10 @@ export class PublicationsComponent implements OnInit {
 
   readonly typesTranslated = computed(() => {
     const types = this.i18n.t().publications.types;
-    return this.typeKeys.map(t => ({ value: t.value, label: types[t.pluralKey] }));
+    // Só mostra os tipos que têm ao menos uma publicação.
+    return this.typeKeys
+      .filter(t => this.publications.some(p => p.type === t.value))
+      .map(t => ({ value: t.value, label: types[t.pluralKey] }));
   });
 
   publications: Publication[] = [

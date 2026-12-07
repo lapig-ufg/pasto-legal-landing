@@ -135,10 +135,10 @@ import { I18nService } from '../../i18n/i18n.service';
       justify-content: center;
       font-size: 0.7rem;
       font-weight: 800;
-      color: #fff;
+      color: var(--color-cta-text);
     }
     .wa-name { font-size: 0.85rem; font-weight: 600; color: #fff; }
-    .wa-status { font-size: 0.65rem; color: rgba(255,255,255,0.6); }
+    .wa-status { font-size: 0.65rem; color: rgba(255,255,255,0.85); }
 
     /* WhatsApp Chat */
     .whatsapp-chat {
@@ -174,7 +174,7 @@ import { I18nService } from '../../i18n/i18n.service';
     }
     .msg-time {
       font-size: 0.55rem;
-      color: rgba(255,255,255,0.4);
+      color: rgba(255,255,255,0.7);
       text-align: right;
       margin-top: 2px;
     }
@@ -303,7 +303,7 @@ import { I18nService } from '../../i18n/i18n.service';
     .voice-label {
       font-family: var(--font-family-mono);
       font-size: 0.65rem;
-      color: rgba(249, 251, 252, 0.5);
+      color: var(--color-text-muted);
       letter-spacing: 1px;
     }
     .voice-text {

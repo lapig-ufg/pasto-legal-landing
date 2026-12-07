@@ -4,7 +4,8 @@
   <script>
     (function() {
       var t = localStorage.getItem('pl-theme');
-      if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+      // Tema claro é o padrão; o escuro vale só para quem escolheu no botão.
+      if (t !== 'dark') document.documentElement.setAttribute('data-theme', 'light');
     })();
   </script>
   <meta charset="utf-8">
@@ -28,7 +29,7 @@
   <meta property="og:image" content="https://pasto.legal/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Pasto Legal — Monitoramento inteligente de pastagens com IA e satélite">
+  <meta property="og:image:alt" content="Pasto Legal: seu pasto monitorado por satélite, direto no WhatsApp. Gratuito, feito pela UFG.">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:locale:alternate" content="en_US">
 
@@ -37,7 +38,7 @@
   <meta name="twitter:title" content="Pasto Legal — Monitoramento Inteligente de Pastagens">
   <meta name="twitter:description" content="IA + satélite Sentinel-2 para monitorar pastagens via WhatsApp. Gratuito e feito no Brasil pelo LAPIG/UFG.">
   <meta name="twitter:image" content="https://pasto.legal/og-image.png">
-  <meta name="twitter:image:alt" content="Pasto Legal — Monitoramento inteligente de pastagens com IA e satélite">
+  <meta name="twitter:image:alt" content="Pasto Legal: seu pasto monitorado por satélite, direto no WhatsApp. Gratuito, feito pela UFG.">
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="pasto_legal_vetor.svg">
@@ -126,8 +127,8 @@
   </script>
 
   <script>
-    if (localStorage.getItem('pl-theme') === 'light') {
-      document.getElementById('theme-color-meta').content = '#E8ECF2';
+    if (localStorage.getItem('pl-theme') !== 'dark') {
+      document.getElementById('theme-color-meta').content = '#FFFFFF';
     }
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
