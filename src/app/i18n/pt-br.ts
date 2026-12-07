@@ -14,7 +14,7 @@ export const ptBr = {
 
   // ═══ Hero ═══
   hero: {
-    badge: 'Gratuito, pelo WhatsApp',
+    badge: 'De graça no WhatsApp',
     titleLight: 'O Futuro é',
     titleGreen: 'Verde',
     titleEnd: 'e Conectado',
@@ -40,7 +40,7 @@ export const ptBr = {
     cards: [
       {
         title: 'Dados de Satélite',
-        desc: 'Integramos dados do MapBiomas, do Global Pasture Watch e do Global Methane Hub, entre outros, para acompanhar a saúde do pasto.',
+        desc: 'Juntamos imagens de satélite e mapas de pastagem de instituições de pesquisa, do Brasil e de fora, para mostrar como está seu pasto.',
         reveal: '→ NDVI, EVI e índices de biomassa processados automaticamente.'
       },
       {
@@ -51,7 +51,7 @@ export const ptBr = {
       {
         title: 'Pecuária Regenerativa',
         desc: 'Práticas que recuperam o solo e aumentam a produtividade de forma sustentável.',
-        reveal: '→ Sugestões de manejo para recuperar e conservar o pasto.'
+        reveal: '→ Orientações da Embrapa sobre lotação, manejo do capim e recuperação de pasto.'
       },
       {
         title: 'WhatsApp Nativo',
@@ -113,7 +113,7 @@ export const ptBr = {
     tag: 'Infraestrutura',
     title: 'Arquitetura Geral',
     titleHighlight: 'do serviço',
-    subtitle: 'Inteligência artificial que junta dados de satélite, clima e práticas de manejo para responder ao produtor.',
+    subtitle: 'O Pasto Legal lê sua mensagem, consulta imagens de satélite, mapas de pastagem, previsão do tempo e orientações da Embrapa, e responde no WhatsApp.',
     entryLabels: {
       textLocation: 'Localização',
       audio: 'Áudio',
@@ -127,7 +127,7 @@ export const ptBr = {
       { name: 'INPE / CEMPA-Cerrado', desc: 'Dados agrometeorológicos, alertas climáticos' }
     ],
     motors: [
-      { name: 'Modelo de linguagem', desc: 'Entende e responde as mensagens' },
+      { name: 'Inteligência artificial', desc: 'Entende texto, áudio ou foto e escreve a resposta' },
       { name: 'Motor geográfico', desc: 'Motor de processamento geográfico' },
       { name: 'Banco de dados', desc: 'Banco de dados de usuários' }
     ],
@@ -147,7 +147,7 @@ export const ptBr = {
     columns: {
       platform: {
         title: 'Plataforma',
-        whatsapp: 'WhatsApp',
+        whatsapp: 'Abrir conversa no WhatsApp',
         docs: 'Documentação',
         api: 'API',
         status: 'Status'
@@ -430,7 +430,7 @@ export const ptBr = {
       steps: [
         { number: '01', title: 'Envio da localização', desc: 'O usuário envia a localização ou CAR da propriedade.' },
         { number: '02', title: 'Recuperação dos limites', desc: 'O Pasto Legal busca e recupera os limites da propriedade na base do Cadastro Ambiental Rural.' },
-        { number: '03', title: 'Análise de Pastagem', desc: 'Com base nos dados do Mapa de Pastagens do Mapbiomas e nos dados do Global Pasture Watch, é gerada uma análise inicial do pasto.' },
+        { number: '03', title: 'Análise de Pastagem', desc: 'Com os limites da fazenda, o Pasto Legal cruza os mapas de pastagem do MapBiomas e do Global Pasture Watch e faz a primeira análise do pasto.' },
         { number: '04', title: 'Inteligência', desc: 'A partir de perguntas e interação com o usuário, novas análises são geradas.' },
         { number: '05', title: 'Entrega', desc: 'Em áudio ou texto, sempre em linguagem acessível, o Pasto Legal propõe formas de melhorar a qualidade de pastagem.' }
       ]
@@ -487,7 +487,7 @@ export const ptBr = {
     tech: {
       tag: 'Tecnologia',
       title: 'Ciência aberta e reproduzível',
-      desc: 'O código do Pasto Legal é aberto e está publicado no GitHub. Transparência e reprodutibilidade são pilares do projeto.'
+      desc: 'O código do Pasto Legal é aberto e público no GitHub. Qualquer pesquisador pode ver como o serviço funciona e repetir as análises.'
     },
     contact: {
       tag: 'Contato',
