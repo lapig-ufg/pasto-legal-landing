@@ -10,7 +10,7 @@ export const en: Translations = {
     infrastructure: 'Infrastructure',
     publications: 'Publications',
     about: 'About',
-    cta: 'Chat on WhatsApp'
+    cta: 'Chat with Pasto Legal'
   },
 
   hero: {
@@ -19,7 +19,7 @@ export const en: Translations = {
     titleGreen: 'Green',
     titleEnd: 'and Connected',
     subtitle: 'AI-powered WhatsApp assistant to monitor your pasture health with satellite data. Open science, free, and made in Brazil.',
-    cta: 'Chat on WhatsApp',
+    cta: 'Chat with Pasto Legal',
     ctaSecondary: 'How it works'
   },
 

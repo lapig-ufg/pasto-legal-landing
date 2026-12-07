@@ -9,7 +9,7 @@ export const ptBr = {
     infrastructure: 'Infraestrutura',
     publications: 'Publicações',
     about: 'Sobre',
-    cta: 'Chamar no WhatsApp'
+    cta: 'Converse com o Pasto Legal'
   },
 
   // ═══ Hero ═══
@@ -19,7 +19,7 @@ export const ptBr = {
     titleGreen: 'Verde',
     titleEnd: 'e Conectado',
     subtitle: 'Inteligência artificial via WhatsApp para monitorar a saúde do seu pasto com dados de satélite e conhecimento de campo. Ciência aberta, gratuita e feita no Brasil.',
-    cta: 'Chamar no WhatsApp',
+    cta: 'Converse com o Pasto Legal',
     ctaSecondary: 'Como funciona'
   },
 
