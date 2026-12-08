@@ -58,7 +58,7 @@ export class ThemeToggleComponent implements OnInit {
     if (next) {
       document.documentElement.setAttribute('data-theme', 'light');
       localStorage.setItem('pl-theme', 'light');
-      if (meta) meta.content = '#E8ECF2';
+      if (meta) meta.content = '#FFFFFF';
     } else {
       document.documentElement.removeAttribute('data-theme');
       localStorage.setItem('pl-theme', 'dark');

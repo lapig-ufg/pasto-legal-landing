@@ -9,17 +9,17 @@ export const ptBr = {
     infrastructure: 'Infraestrutura',
     publications: 'Publicações',
     about: 'Sobre',
-    cta: 'Testar App'
+    cta: 'Converse com o Pasto Legal'
   },
 
   // ═══ Hero ═══
   hero: {
-    badge: 'Monitoramento em Tempo Real',
+    badge: 'De graça no WhatsApp',
     titleLight: 'O Futuro é',
     titleGreen: 'Verde',
     titleEnd: 'e Conectado',
     subtitle: 'Inteligência artificial via WhatsApp para monitorar a saúde do seu pasto com dados de satélite e conhecimento de campo. Ciência aberta, gratuita e feita no Brasil.',
-    cta: 'Testar o Pasto Legal',
+    cta: 'Converse com o Pasto Legal',
     ctaSecondary: 'Como funciona'
   },
 
@@ -40,7 +40,7 @@ export const ptBr = {
     cards: [
       {
         title: 'Dados de Satélite',
-        desc: 'Múltiplas Bases de Dados Integramos dados do Mapbiomas, Global Pasture Watch e Global Methane Hub, entre outros, para monitorar a saúde do pasto.',
+        desc: 'Juntamos imagens de satélite e mapas de pastagem de instituições de pesquisa, do Brasil e de fora, para mostrar como está seu pasto.',
         reveal: '→ NDVI, EVI e índices de biomassa processados automaticamente.'
       },
       {
@@ -51,7 +51,7 @@ export const ptBr = {
       {
         title: 'Pecuária Regenerativa',
         desc: 'Práticas que recuperam o solo e aumentam a produtividade de forma sustentável.',
-        reveal: '→ Recomendações personalizadas por bioma e tipo de solo.'
+        reveal: '→ Orientações da Embrapa sobre lotação, manejo do capim e recuperação de pasto.'
       },
       {
         title: 'WhatsApp Nativo',
@@ -85,21 +85,26 @@ export const ptBr = {
     ],
     phoneMockup: {
       chat: {
-        msg1: 'Localização enviada: Fazenda São Jorge, GO',
-        msg2: 'Localização recebida! Analisando dados Sentinel-2 da sua área...',
-        msg3: 'Relatório de Biomassa — Últimos 30 dias:',
-        msg4: 'Biomassa em alta: +22% no último mês. Seu pasto está saudável!',
-        msg5: 'E a degradação na área norte?'
+        // Conversa real com o Pasto Legal, agosto de 2026 (trecho, texto sem alteração)
+        ask: 'Quero ver o mapa',
+        inputPlaceholder: 'Mensagem',
+        mapAlt: 'Mapa de biomassa da Fazenda Tailândia, agosto de 2026, feito com imagens de satélite. Áreas em verde-escuro têm mais matéria seca; áreas claras e avermelhadas, menos.',
+        replyStart: 'Prontinho! Aqui está o mapa de matéria seca (biomassa) da ',
+        farm: 'Fazenda Tailândia',
+        replyMiddle: ' para o mês de referência de ',
+        month: 'agosto de 2026',
+        replyEnd: ' (período mais recente disponível).',
+        explain: 'As áreas em tons de verde mais escuro indicam maior concentração de biomassa, enquanto os tons mais claros e avermelhados mostram onde o volume de matéria seca está mais baixo.'
       },
       location: {
-        bubble: 'Fazenda São Jorge'
+        bubble: 'Fazenda Tailândia'
       },
       scanner: {
         label: 'ANALISANDO COBERTURA...'
       },
       voice: {
         label: 'PROCESSANDO ÁUDIO',
-        text: 'Biomassa: +22% ✓'
+        text: 'Áudio recebido ✓'
       }
     }
   },
@@ -109,7 +114,7 @@ export const ptBr = {
     tag: 'Infraestrutura',
     title: 'Arquitetura Geral',
     titleHighlight: 'do serviço',
-    subtitle: 'Sistema multi-agentes de IA integrando dados geoespaciais, climáticos e práticas agropecuárias em tempo real.',
+    subtitle: 'O Pasto Legal lê sua mensagem, consulta imagens de satélite, mapas de pastagem, previsão do tempo e orientações da Embrapa, e responde no WhatsApp.',
     entryLabels: {
       textLocation: 'Localização',
       audio: 'Áudio',
@@ -123,11 +128,11 @@ export const ptBr = {
       { name: 'INPE / CEMPA-Cerrado', desc: 'Dados agrometeorológicos, alertas climáticos' }
     ],
     motors: [
-      { name: 'Gemini 2.5 Flash', desc: 'Motor de processamento IA' },
+      { name: 'Inteligência artificial', desc: 'Entende texto, áudio ou foto e escreve a resposta' },
       { name: 'Motor geográfico', desc: 'Motor de processamento geográfico' },
       { name: 'Banco de dados', desc: 'Banco de dados de usuários' }
     ],
-    agentsLabel: 'Sistema multi-agentes IA'
+    agentsLabel: 'Fontes de dados'
   },
 
   // ═══ Partners Section ═══
@@ -143,7 +148,7 @@ export const ptBr = {
     columns: {
       platform: {
         title: 'Plataforma',
-        whatsapp: 'WhatsApp Bot',
+        whatsapp: 'Abrir conversa no WhatsApp',
         docs: 'Documentação',
         api: 'API',
         status: 'Status'
@@ -200,7 +205,7 @@ export const ptBr = {
         list: [
           'Monitoramento da saúde de pastagens por meio de dados de satélite (Sentinel-2);',
           'Análise de vigor vegetativo e sazonalidade via índices espectrais (NDVI, EVI);',
-          'Interação por inteligência artificial via WhatsApp, utilizando modelos de linguagem (Google Gemini);',
+          'Interação por inteligência artificial via WhatsApp, utilizando modelos de linguagem (Google Gemini e, como reserva, modelos abertos pelo Ollama);',
           'Acesso gratuito a dados e relatórios geoespaciais.'
         ]
       },
@@ -222,7 +227,7 @@ export const ptBr = {
       {
         title: '5. Propriedade Intelectual',
         paragraphs: [
-          'O código-fonte do Pasto Legal é distribuído sob licença MIT, conforme disponibilizado em repositório público. Contudo, a marca "Pasto Legal", seus elementos visuais, logotipos e identidade visual são de titularidade da UFG e do LAPIG, sendo vedada sua reprodução sem autorização prévia.',
+          'O código-fonte do assistente Pasto Legal é distribuído sob a licença GPL-3.0, e o deste site sob a licença MIT, ambos em repositórios públicos. Contudo, a marca "Pasto Legal", seus elementos visuais, logotipos e identidade visual são de titularidade da UFG e do LAPIG, sendo vedada sua reprodução sem autorização prévia.',
           'Os dados geoespaciais utilizados são provenientes de fontes públicas (Programa Copernicus/ESA) e estão sujeitos às respectivas licenças de uso.'
         ]
       },
@@ -308,6 +313,7 @@ export const ptBr = {
         paragraphs: ['Os dados pessoais poderão ser compartilhados com:'],
         list: [
           'Google (Gemini API): as mensagens enviadas ao bot são processadas pela API do Google Gemini para geração de respostas. O Google atua como operador de dados, sujeito aos seus próprios termos de privacidade;',
+          'Ollama: quando o Google Gemini não está disponível, as mensagens podem ser processadas por modelos abertos executados pelo serviço Ollama. O Ollama atua como operador de dados, sujeito aos seus próprios termos de privacidade;',
           'Provedores de infraestrutura: serviços de hospedagem e armazenamento em nuvem necessários à operação da plataforma;',
           'Parceiros institucionais (iCS, Solved): dados agregados e anonimizados para fins de relatórios de impacto.'
         ],
@@ -363,7 +369,7 @@ export const ptBr = {
       },
       {
         title: '10. Transferência Internacional',
-        paragraphs: ['Os dados pessoais poderão ser transferidos para servidores localizados fora do Brasil, em conformidade com o art. 33 da LGPD, especialmente para processamento pela API do Google Gemini. Nesses casos, são adotadas salvaguardas contratuais e técnicas para garantir nível de proteção compatível com a legislação brasileira.']
+        paragraphs: ['Os dados pessoais poderão ser transferidos para servidores localizados fora do Brasil, em conformidade com o art. 33 da LGPD, especialmente para processamento pelos serviços de inteligência artificial (Google Gemini e Ollama). Nesses casos, são adotadas salvaguardas contratuais e técnicas para garantir nível de proteção compatível com a legislação brasileira.']
       },
       {
         title: '11. Menores de Idade',
@@ -426,7 +432,7 @@ export const ptBr = {
       steps: [
         { number: '01', title: 'Envio da localização', desc: 'O usuário envia a localização ou CAR da propriedade.' },
         { number: '02', title: 'Recuperação dos limites', desc: 'O Pasto Legal busca e recupera os limites da propriedade na base do Cadastro Ambiental Rural.' },
-        { number: '03', title: 'Análise de Pastagem', desc: 'Com base nos dados do Mapa de Pastagens do Mapbiomas e nos dados do Global Pasture Watch, é gerada uma análise inicial de vigor.' },
+        { number: '03', title: 'Análise de Pastagem', desc: 'Com os limites da fazenda, o Pasto Legal cruza os mapas de pastagem do MapBiomas e do Global Pasture Watch e faz a primeira análise do pasto.' },
         { number: '04', title: 'Inteligência', desc: 'A partir de perguntas e interação com o usuário, novas análises são geradas.' },
         { number: '05', title: 'Entrega', desc: 'Em áudio ou texto, sempre em linguagem acessível, o Pasto Legal propõe formas de melhorar a qualidade de pastagem.' }
       ]
@@ -434,8 +440,8 @@ export const ptBr = {
     team: {
       tag: 'Equipe',
       title: 'Quem faz o Pasto Legal',
-      p1: 'O projeto é desenvolvido e mantido pelo Laboratório de Sensoriamento Remoto e Geoprocessamento (LAPIG), vinculado ao Instituto de Estudos Socioambientais (IESA) da Universidade Federal de Goiás (UFG) e pela Solved - Soluções em Geoinformação.',
-      p2: 'Nossa equipe multidisciplinar reúne pesquisadores, engenheiros e estudantes das áreas de sensoriamento remoto, ciências ambientais, ciência da computação, agronomia, zootecnia, inteligência artificial e ciências ambientais.',
+      p1: 'O projeto é desenvolvido e mantido pelo Laboratório de Processamento de Imagens e Geoprocessamento (LAPIG), vinculado ao Instituto de Estudos Socioambientais (IESA) da Universidade Federal de Goiás (UFG) e pela Solved - Soluções em Geoinformação.',
+      p2: 'Nossa equipe multidisciplinar reúne pesquisadores, engenheiros e estudantes das áreas de sensoriamento remoto, ciências ambientais, ciência da computação, agronomia, zootecnia, e inteligência artificial.',
       groups: [
         {
           title: 'Coordenação Geral',
@@ -483,7 +489,7 @@ export const ptBr = {
     tech: {
       tag: 'Tecnologia',
       title: 'Ciência aberta e reproduzível',
-      desc: 'Todo o código do Pasto Legal é distribuído sob licença MIT. Transparência e reprodutibilidade são pilares do projeto.'
+      desc: 'O código do Pasto Legal é aberto e público no GitHub. Qualquer pesquisador pode ver como o serviço funciona e repetir as análises.'
     },
     contact: {
       tag: 'Contato',

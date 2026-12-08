@@ -4,7 +4,8 @@
   <script>
     (function() {
       var t = localStorage.getItem('pl-theme');
-      if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+      // Tema claro é o padrão; o escuro vale só para quem escolheu no botão.
+      if (t !== 'dark') document.documentElement.setAttribute('data-theme', 'light');
     })();
   </script>
   <meta charset="utf-8">
@@ -17,18 +18,18 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#1a252f" id="theme-color-meta">
   <meta name="color-scheme" content="dark light">
-  <link rel="canonical" href="https://lapig-ufg.github.io/pasto-legal-landing/">
+  <link rel="canonical" href="https://pasto.legal/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Pasto Legal">
   <meta property="og:title" content="Pasto Legal — Monitoramento Inteligente de Pastagens via WhatsApp">
   <meta property="og:description" content="IA + dados de satélite Sentinel-2 para monitorar a saúde do seu pasto direto pelo WhatsApp. Gratuito, científico e feito no Brasil pelo LAPIG/UFG.">
-  <meta property="og:url" content="https://lapig-ufg.github.io/pasto-legal-landing/">
-  <meta property="og:image" content="https://lapig-ufg.github.io/pasto-legal-landing/og-image.png">
+  <meta property="og:url" content="https://pasto.legal/">
+  <meta property="og:image" content="https://pasto.legal/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Pasto Legal — Monitoramento inteligente de pastagens com IA e satélite">
+  <meta property="og:image:alt" content="Pasto Legal: seu pasto monitorado por satélite, direto no WhatsApp. Gratuito, feito pela UFG.">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:locale:alternate" content="en_US">
 
@@ -36,18 +37,17 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Pasto Legal — Monitoramento Inteligente de Pastagens">
   <meta name="twitter:description" content="IA + satélite Sentinel-2 para monitorar pastagens via WhatsApp. Gratuito e feito no Brasil pelo LAPIG/UFG.">
-  <meta name="twitter:image" content="https://lapig-ufg.github.io/pasto-legal-landing/og-image.png">
-  <meta name="twitter:image:alt" content="Pasto Legal — Monitoramento inteligente de pastagens com IA e satélite">
+  <meta name="twitter:image" content="https://pasto.legal/og-image.png">
+  <meta name="twitter:image:alt" content="Pasto Legal: seu pasto monitorado por satélite, direto no WhatsApp. Gratuito, feito pela UFG.">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="icon" type="image/svg+xml" href="pasto_legal_vetor.svg">
   <link rel="icon" type="image/x-icon" href="favicon.ico" sizes="48x48">
   <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
 
   <!-- Multilingual -->
-  <link rel="alternate" hreflang="pt-BR" href="https://lapig-ufg.github.io/pasto-legal-landing/">
-  <link rel="alternate" hreflang="en" href="https://lapig-ufg.github.io/pasto-legal-landing/?lang=en">
-  <link rel="alternate" hreflang="x-default" href="https://lapig-ufg.github.io/pasto-legal-landing/">
+  <link rel="alternate" hreflang="pt-BR" href="https://pasto.legal/">
+  <link rel="alternate" hreflang="x-default" href="https://pasto.legal/">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -59,7 +59,7 @@
         "name": "Pasto Legal",
         "alternateName": "PastoLegal",
         "description": "Plataforma de inteligência artificial que monitora a saúde de pastagens via WhatsApp com dados de satélite Sentinel-2.",
-        "url": "https://lapig-ufg.github.io/pasto-legal-landing/",
+        "url": "https://pasto.legal/",
         "applicationCategory": "EnvironmentalMonitoring",
         "operatingSystem": "Web, WhatsApp",
         "offers": {
@@ -82,11 +82,11 @@
           "Monitoramento de pastagens via WhatsApp",
           "Análise com imagens Sentinel-2",
           "Índices de vegetação (NDVI, EVI)",
-          "Inteligência artificial com Google Gemini",
+          "Inteligência artificial",
           "Processamento via Google Earth Engine",
           "Relatórios automáticos de saúde do pasto"
         ],
-        "screenshot": "https://lapig-ufg.github.io/pasto-legal-landing/og-image.png",
+        "screenshot": "https://pasto.legal/og-image.png",
         "inLanguage": ["pt-BR", "en"]
       },
       {
@@ -94,7 +94,7 @@
         "name": "LAPIG",
         "legalName": "Laboratório de Processamento de Imagens e Geoprocessamento",
         "url": "https://www.lapig.iesa.ufg.br/",
-        "logo": "https://lapig-ufg.github.io/pasto-legal-landing/logo.svg",
+        "logo": "https://pasto.legal/logo.svg",
         "email": "lapig.ufg@gmail.com",
         "address": {
           "@type": "PostalAddress",
@@ -118,7 +118,7 @@
             "@type": "ListItem",
             "position": 1,
             "name": "Início",
-            "item": "https://lapig-ufg.github.io/pasto-legal-landing/"
+            "item": "https://pasto.legal/"
           }
         ]
       }
@@ -127,8 +127,8 @@
   </script>
 
   <script>
-    if (localStorage.getItem('pl-theme') === 'light') {
-      document.getElementById('theme-color-meta').content = '#E8ECF2';
+    if (localStorage.getItem('pl-theme') !== 'dark') {
+      document.getElementById('theme-color-meta').content = '#FFFFFF';
     }
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">

@@ -23,7 +23,7 @@ export class AboutComponent implements OnInit, AfterViewInit, OnDestroy {
     { name: 'Sentinel-2', desc: 'Images' },
     { name: 'Google Earth Engine', desc: 'Processing' },
     { name: 'Python', desc: 'Backend' },
-    { name: 'Google Gemini', desc: 'LLM' },
+    { name: 'Modelos de linguagem', desc: 'LLM' },
     { name: 'WhatsApp API', desc: 'Channel' },
     { name: 'Angular', desc: 'Portal' },
     { name: 'PostGIS', desc: 'Geodata' },

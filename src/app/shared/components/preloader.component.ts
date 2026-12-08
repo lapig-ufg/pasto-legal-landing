@@ -15,9 +15,6 @@ import { LogoComponent } from './logo.component';
         <div class="animate-[preloader-pulse_1.2s_ease-in-out_infinite] text-verde-bio">
           <app-logo [size]="96" />
         </div>
-        <div class="font-heading font-extrabold text-[2rem] text-verde-bio animate-[preloader-pulse_1.2s_ease-in-out_infinite]">
-          Pasto<span class="text-branco-nuvem font-light">Legal</span>
-        </div>
       </div>
     }
   `

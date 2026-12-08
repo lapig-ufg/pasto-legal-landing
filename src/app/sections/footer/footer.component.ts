@@ -2,6 +2,7 @@ import { Component, ChangeDetectionStrategy, inject, computed } from '@angular/c
 import { RouterLink } from '@angular/router';
 import { LogoComponent } from '../../shared/components/logo.component';
 import { I18nService } from '../../i18n/i18n.service';
+import { WHATSAPP_URL } from '../../shared/whatsapp';
 
 @Component({
   selector: 'app-footer',
@@ -37,14 +38,7 @@ import { I18nService } from '../../i18n/i18n.service';
 
       <!-- Bottom Bar -->
       <div class="max-w-[1200px] mx-auto mt-8 sm:mt-12 pt-6 sm:pt-8 border-t border-border-subtle flex flex-col md:flex-row justify-between items-center text-[0.65rem] sm:text-[0.75rem] text-text-faint gap-3 sm:gap-4 text-center md:text-left">
-        <span>{{ i18n.t().footer.copyright }} <a href="#" class="text-verde-bio no-underline">{{ i18n.t().footer.license }}</a></span>
-        <div class="flex flex-wrap justify-center gap-3 sm:gap-6 items-center text-[0.7rem] text-text-faint font-mono">
-          <span>UFG</span>
-          <span>•</span>
-          <span>SENTINEL-2</span>
-          <span>•</span>
-          <span>GOOGLE GEMINI</span>
-        </div>
+        <span>{{ i18n.t().footer.copyright }} <a href="https://github.com/lapig-ufg/pasto-legal-landing/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" class="text-verde-bio no-underline">{{ i18n.t().footer.license }}</a></span>
       </div>
     </footer>
   `
@@ -58,7 +52,7 @@ export class FooterComponent {
       {
         title: f.platform.title + ' & ' + f.community.title,
         links: [
-          { label: f.platform.whatsapp, href: 'https://docs.google.com/forms/d/e/1FAIpQLSepSZGScWS5PsN0fkqEu6-qigmNq194eTgSIFB0ey5VNg3oUg/viewform' },
+          { label: f.platform.whatsapp, href: WHATSAPP_URL },
           { label: f.community.github, href: 'https://github.com/lapig-ufg/pasto-legal' },
           { label: f.community.publications, route: '/publicacoes' }
         ]

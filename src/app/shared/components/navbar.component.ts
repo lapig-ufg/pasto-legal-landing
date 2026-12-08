@@ -3,12 +3,14 @@ import { RouterLink } from '@angular/router';
 import { LogoComponent } from './logo.component';
 import { ThemeToggleComponent } from './theme-toggle.component';
 import { LangToggleComponent } from './lang-toggle.component';
+import { WhatsappGlyphComponent } from './whatsapp-glyph.component';
 import { I18nService } from '../../i18n/i18n.service';
+import { WHATSAPP_URL } from '../whatsapp';
 
 @Component({
   selector: 'app-navbar',
   standalone: true,
-  imports: [LogoComponent, ThemeToggleComponent, LangToggleComponent, RouterLink],
+  imports: [LogoComponent, ThemeToggleComponent, LangToggleComponent, RouterLink, WhatsappGlyphComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <nav
@@ -23,7 +25,8 @@ import { I18nService } from '../../i18n/i18n.service';
           <li><a routerLink="/publicacoes" class="nav-link" (click)="closeMenu()">{{ i18n.t().nav.publications }}</a></li>
           <li><a routerLink="/sobre" class="nav-link" (click)="closeMenu()">{{ i18n.t().nav.about }}</a></li>
           <li>
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSepSZGScWS5PsN0fkqEu6-qigmNq194eTgSIFB0ey5VNg3oUg/viewform" target="_blank" rel="noopener noreferrer" class="nav-cta bg-[var(--color-cta-bg)] text-[var(--color-cta-text)]! px-6 py-2.5 rounded-full font-bold text-[0.8rem] shadow-[0_0_20px_var(--color-cta-glow)] hover:bg-white hover:-translate-y-0.5 transition-all duration-300" (click)="closeMenu()">
+            <a [href]="whatsappUrl" target="_blank" rel="noopener noreferrer" class="nav-cta inline-flex items-center gap-2 bg-[var(--color-cta-bg)] text-[var(--color-cta-text)]! px-6 py-2.5 rounded-full font-bold text-[0.8rem] shadow-[0_0_20px_var(--color-cta-glow)] hover:bg-[var(--color-cta-hover)] hover:-translate-y-0.5 transition-all duration-300" (click)="closeMenu()">
+              <app-whatsapp-glyph [size]="16" />
               {{ i18n.t().nav.cta }}
             </a>
           </li>
@@ -81,6 +84,7 @@ import { I18nService } from '../../i18n/i18n.service';
 })
 export class NavbarComponent implements OnInit, OnDestroy {
   readonly i18n = inject(I18nService);
+  readonly whatsappUrl = WHATSAPP_URL;
   scrolled = signal(false);
   menuOpen = signal(false);
   logoSize = 48;

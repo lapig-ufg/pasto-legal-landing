@@ -10,16 +10,16 @@ export const en: Translations = {
     infrastructure: 'Infrastructure',
     publications: 'Publications',
     about: 'About',
-    cta: 'Try App'
+    cta: 'Chat with Pasto Legal'
   },
 
   hero: {
-    badge: 'Real-Time Monitoring',
+    badge: 'Free on WhatsApp',
     titleLight: 'The Future is',
     titleGreen: 'Green',
     titleEnd: 'and Connected',
     subtitle: 'AI-powered WhatsApp assistant to monitor your pasture health with satellite data. Open science, free, and made in Brazil.',
-    cta: 'Try Pasto Legal',
+    cta: 'Chat with Pasto Legal',
     ctaSecondary: 'How it works'
   },
 
@@ -38,7 +38,7 @@ export const en: Translations = {
     cards: [
       {
         title: 'Satellite Data',
-        desc: 'Multiple Data Sources — We integrate data from Mapbiomas, Global Pasture Watch, and the Global Methane Hub, among others, to monitor pasture health.',
+        desc: 'We combine satellite imagery and pasture maps from research institutions in Brazil and abroad to show how your pasture is doing.',
         reveal: '→ NDVI, EVI, and biomass indices processed automatically.'
       },
       {
@@ -49,7 +49,7 @@ export const en: Translations = {
       {
         title: 'Regenerative Ranching',
         desc: 'Practices that restore soil and increase productivity sustainably.',
-        reveal: '→ Personalized recommendations by biome and soil type.'
+        reveal: '→ Embrapa guidance on stocking rate, grass management, and pasture recovery.'
       },
       {
         title: 'Native WhatsApp',
@@ -77,26 +77,31 @@ export const en: Translations = {
       {
         number: '03 — VOICE COMMAND',
         title: 'Talk to the AI',
-        description: 'Send a voice message asking about your pasture. Google Gemini processes speech and responds with intelligence.'
+        description: 'Send a voice message asking about your pasture. Pasto Legal understands your speech and answers.'
       }
     ],
     phoneMockup: {
       chat: {
-        msg1: 'Location sent: Fazenda São Jorge, GO',
-        msg2: 'Location received! Analyzing Sentinel-2 data for your area...',
-        msg3: 'Biomass Report — Last 30 days:',
-        msg4: 'Biomass rising: +22% last month. Your pasture is healthy!',
-        msg5: 'What about degradation in the north area?'
+        // Real chat with Pasto Legal, August 2026 (excerpt, translated from Portuguese)
+        ask: 'I want to see the map',
+        inputPlaceholder: 'Message',
+        mapAlt: 'Biomass map of Fazenda Tailândia, August 2026, built from satellite images. Dark green areas have more dry matter; light and reddish areas, less.',
+        replyStart: 'All set! Here is the dry matter (biomass) map of ',
+        farm: 'Fazenda Tailândia',
+        replyMiddle: ' for the reference month of ',
+        month: 'August 2026',
+        replyEnd: ' (most recent period available).',
+        explain: 'Darker green areas show higher biomass, while lighter and reddish tones show where dry matter is lower.'
       },
       location: {
-        bubble: 'Fazenda São Jorge'
+        bubble: 'Fazenda Tailândia'
       },
       scanner: {
         label: 'ANALYZING COVERAGE...'
       },
       voice: {
         label: 'PROCESSING AUDIO',
-        text: 'Biomass: +22% ✓'
+        text: 'Audio received ✓'
       }
     }
   },
@@ -105,7 +110,7 @@ export const en: Translations = {
     tag: 'Architecture',
     title: 'General Service',
     titleHighlight: 'Architecture',
-    subtitle: 'Multi-agent AI system integrating geospatial, climate, and agropastoral data in real time.',
+    subtitle: 'Pasto Legal reads your message, checks satellite images, pasture maps, weather forecasts, and Embrapa guidance, and replies on WhatsApp.',
     entryLabels: {
       textLocation: 'Location',
       audio: 'Audio',
@@ -119,11 +124,11 @@ export const en: Translations = {
       { name: 'Agno', desc: 'Climate and pasture management alerts in real time' }
     ],
     motors: [
-      { name: 'Gemini 2.5 Flash', desc: 'AI processing engine' },
+      { name: 'Artificial intelligence', desc: 'Understands text, audio, or photos and writes the reply' },
       { name: 'Geo engine', desc: 'Geographic processing engine' },
       { name: 'Database', desc: 'User database' }
     ],
-    agentsLabel: 'Multi-agent AI System'
+    agentsLabel: 'Data sources'
   },
 
   partners: {
@@ -137,7 +142,7 @@ export const en: Translations = {
     columns: {
       platform: {
         title: 'Platform',
-        whatsapp: 'WhatsApp Bot',
+        whatsapp: 'Open WhatsApp chat',
         docs: 'Documentation',
         api: 'API',
         status: 'Status'
@@ -191,7 +196,7 @@ export const en: Translations = {
         list: [
           'Pasture health monitoring through satellite data (Sentinel-2);',
           'Vegetative vigor and seasonality analysis via spectral indices (NDVI, EVI);',
-          'AI-powered interaction via WhatsApp, using language models (Google Gemini);',
+          'AI-powered interaction via WhatsApp, using language models (Google Gemini and, as a backup, open models through Ollama);',
           'Free access to geospatial data and reports.'
         ]
       },
@@ -213,7 +218,7 @@ export const en: Translations = {
       {
         title: '5. Intellectual Property',
         paragraphs: [
-          'Pasto Legal\'s source code is distributed under the MIT license, as available in the public repository. However, the "Pasto Legal" brand, its visual elements, logos, and visual identity are owned by UFG and LAPIG, and their reproduction without prior authorization is prohibited.',
+          'The source code of the Pasto Legal assistant is distributed under the GPL-3.0 license, and the code of this website under the MIT license, both in public repositories. However, the "Pasto Legal" brand, its visual elements, logos, and visual identity are owned by UFG and LAPIG, and their reproduction without prior authorization is prohibited.',
           'The geospatial data used comes from public sources (Copernicus/ESA Programme) and is subject to their respective usage licenses.'
         ]
       },
@@ -298,6 +303,7 @@ export const en: Translations = {
         paragraphs: ['Personal data may be shared with:'],
         list: [
           'Google (Gemini API): messages sent to the bot are processed by the Google Gemini API for response generation. Google acts as a data processor, subject to its own privacy terms;',
+          'Ollama: when Google Gemini is unavailable, messages may be processed by open models run by the Ollama service. Ollama acts as a data processor, subject to its own privacy terms;',
           'Infrastructure providers: hosting and cloud storage services necessary for platform operation;',
           'Institutional partners (iCS, Solved): aggregated and anonymized data for impact reporting purposes.'
         ],
@@ -353,7 +359,7 @@ export const en: Translations = {
       },
       {
         title: '10. International Transfer',
-        paragraphs: ['Personal data may be transferred to servers located outside Brazil, in compliance with article 33 of the LGPD, especially for processing by the Google Gemini API. In such cases, contractual and technical safeguards are adopted to ensure a level of protection compatible with Brazilian legislation.']
+        paragraphs: ['Personal data may be transferred to servers located outside Brazil, in compliance with article 33 of the LGPD, especially for processing by the artificial intelligence services (Google Gemini and Ollama). In such cases, contractual and technical safeguards are adopted to ensure a level of protection compatible with Brazilian legislation.']
       },
       {
         title: '11. Minors',
@@ -414,7 +420,7 @@ export const en: Translations = {
       steps: [
         { number: '01', title: 'Send Location', desc: 'The user sends the property location or CAR registration number.' },
         { number: '02', title: 'Boundary Retrieval', desc: 'Pasto Legal fetches and retrieves the property boundaries from the Rural Environmental Registry (CAR) database.' },
-        { number: '03', title: 'Pasture Analysis', desc: 'Based on Mapbiomas Pasture Map and Global Pasture Watch data, an initial vigor analysis is generated.' },
+        { number: '03', title: 'Pasture Analysis', desc: 'Using the farm boundaries, Pasto Legal cross-references pasture maps from MapBiomas and Global Pasture Watch to run a first pasture analysis.' },
         { number: '04', title: 'Intelligence', desc: 'Through questions and interaction with the user, new analyses are generated.' },
         { number: '05', title: 'Delivery', desc: 'In audio or text, always in accessible language, Pasto Legal proposes ways to improve pasture quality.' }
       ]
@@ -423,7 +429,7 @@ export const en: Translations = {
       tag: 'Team',
       title: 'Who builds Pasto Legal',
       p1: 'The project is developed and maintained by the Image Processing and GIS Laboratory (LAPIG), affiliated with the Institute of Socio-Environmental Studies (IESA) at the Federal University of Goiás (UFG) and by Solved - Geoinformation Solutions.',
-      p2: 'Our multidisciplinary team brings together researchers, engineers, and students from remote sensing, environmental sciences, computer science, agronomy, animal science, artificial intelligence, and environmental sciences.',
+      p2: 'Our multidisciplinary team brings together researchers, engineers, and students from remote sensing, environmental sciences, computer science, agronomy, animal science, and artificial intelligence.',
       groups: [
         {
           title: 'General Coordination',
@@ -471,7 +477,7 @@ export const en: Translations = {
     tech: {
       tag: 'Technology',
       title: 'Open and reproducible science',
-      desc: 'All Pasto Legal code is distributed under the MIT license. Transparency and reproducibility are project pillars.'
+      desc: "Pasto Legal's code is open and publicly available on GitHub. Any researcher can inspect how the service works and reproduce the analyses."
     },
     contact: {
       tag: 'Contact',
