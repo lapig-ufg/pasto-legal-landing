@@ -84,6 +84,7 @@ export const en: Translations = {
       chat: {
         // Real chat with Pasto Legal, August 2026 (excerpt, translated from Portuguese)
         ask: 'I want to see the map',
+        inputPlaceholder: 'Message',
         mapAlt: 'Biomass map of Fazenda Tailândia, August 2026, built from satellite images. Dark green areas have more dry matter; light and reddish areas, less.',
         replyStart: 'All set! Here is the dry matter (biomass) map of ',
         farm: 'Fazenda Tailândia',
@@ -100,7 +101,7 @@ export const en: Translations = {
       },
       voice: {
         label: 'PROCESSING AUDIO',
-        text: 'Biomass: +22% ✓'
+        text: 'Audio received ✓'
       }
     }
   },
@@ -195,7 +196,7 @@ export const en: Translations = {
         list: [
           'Pasture health monitoring through satellite data (Sentinel-2);',
           'Vegetative vigor and seasonality analysis via spectral indices (NDVI, EVI);',
-          'AI-powered interaction via WhatsApp, using language models (Google Gemini);',
+          'AI-powered interaction via WhatsApp, using language models (Google Gemini and, as a backup, open models through Ollama);',
           'Free access to geospatial data and reports.'
         ]
       },
@@ -217,7 +218,7 @@ export const en: Translations = {
       {
         title: '5. Intellectual Property',
         paragraphs: [
-          'Pasto Legal\'s source code is distributed under the MIT license, as available in the public repository. However, the "Pasto Legal" brand, its visual elements, logos, and visual identity are owned by UFG and LAPIG, and their reproduction without prior authorization is prohibited.',
+          'The source code of the Pasto Legal assistant is distributed under the GPL-3.0 license, and the code of this website under the MIT license, both in public repositories. However, the "Pasto Legal" brand, its visual elements, logos, and visual identity are owned by UFG and LAPIG, and their reproduction without prior authorization is prohibited.',
           'The geospatial data used comes from public sources (Copernicus/ESA Programme) and is subject to their respective usage licenses.'
         ]
       },
@@ -302,6 +303,7 @@ export const en: Translations = {
         paragraphs: ['Personal data may be shared with:'],
         list: [
           'Google (Gemini API): messages sent to the bot are processed by the Google Gemini API for response generation. Google acts as a data processor, subject to its own privacy terms;',
+          'Ollama: when Google Gemini is unavailable, messages may be processed by open models run by the Ollama service. Ollama acts as a data processor, subject to its own privacy terms;',
           'Infrastructure providers: hosting and cloud storage services necessary for platform operation;',
           'Institutional partners (iCS, Solved): aggregated and anonymized data for impact reporting purposes.'
         ],
@@ -357,7 +359,7 @@ export const en: Translations = {
       },
       {
         title: '10. International Transfer',
-        paragraphs: ['Personal data may be transferred to servers located outside Brazil, in compliance with article 33 of the LGPD, especially for processing by the Google Gemini API. In such cases, contractual and technical safeguards are adopted to ensure a level of protection compatible with Brazilian legislation.']
+        paragraphs: ['Personal data may be transferred to servers located outside Brazil, in compliance with article 33 of the LGPD, especially for processing by the artificial intelligence services (Google Gemini and Ollama). In such cases, contractual and technical safeguards are adopted to ensure a level of protection compatible with Brazilian legislation.']
       },
       {
         title: '11. Minors',
@@ -427,7 +429,7 @@ export const en: Translations = {
       tag: 'Team',
       title: 'Who builds Pasto Legal',
       p1: 'The project is developed and maintained by the Image Processing and GIS Laboratory (LAPIG), affiliated with the Institute of Socio-Environmental Studies (IESA) at the Federal University of Goiás (UFG) and by Solved - Geoinformation Solutions.',
-      p2: 'Our multidisciplinary team brings together researchers, engineers, and students from remote sensing, environmental sciences, computer science, agronomy, animal science, artificial intelligence, and environmental sciences.',
+      p2: 'Our multidisciplinary team brings together researchers, engineers, and students from remote sensing, environmental sciences, computer science, agronomy, animal science, and artificial intelligence.',
       groups: [
         {
           title: 'General Coordination',

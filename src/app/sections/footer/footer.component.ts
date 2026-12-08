@@ -39,13 +39,6 @@ import { WHATSAPP_URL } from '../../shared/whatsapp';
       <!-- Bottom Bar -->
       <div class="max-w-[1200px] mx-auto mt-8 sm:mt-12 pt-6 sm:pt-8 border-t border-border-subtle flex flex-col md:flex-row justify-between items-center text-[0.65rem] sm:text-[0.75rem] text-text-faint gap-3 sm:gap-4 text-center md:text-left">
         <span>{{ i18n.t().footer.copyright }} <a href="https://github.com/lapig-ufg/pasto-legal-landing/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" class="text-verde-bio no-underline">{{ i18n.t().footer.license }}</a></span>
-        <div class="flex flex-wrap justify-center gap-3 sm:gap-6 items-center text-[0.7rem] text-text-faint font-mono">
-          <span>UFG</span>
-          <span>•</span>
-          <span>SENTINEL-2</span>
-          <span>•</span>
-          <span>GOOGLE GEMINI</span>
-        </div>
       </div>
     </footer>
   `

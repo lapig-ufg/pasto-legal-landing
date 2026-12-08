@@ -87,6 +87,7 @@ export const ptBr = {
       chat: {
         // Conversa real com o Pasto Legal, agosto de 2026 (trecho, texto sem alteração)
         ask: 'Quero ver o mapa',
+        inputPlaceholder: 'Mensagem',
         mapAlt: 'Mapa de biomassa da Fazenda Tailândia, agosto de 2026, feito com imagens de satélite. Áreas em verde-escuro têm mais matéria seca; áreas claras e avermelhadas, menos.',
         replyStart: 'Prontinho! Aqui está o mapa de matéria seca (biomassa) da ',
         farm: 'Fazenda Tailândia',
@@ -103,7 +104,7 @@ export const ptBr = {
       },
       voice: {
         label: 'PROCESSANDO ÁUDIO',
-        text: 'Biomassa: +22% ✓'
+        text: 'Áudio recebido ✓'
       }
     }
   },
@@ -204,7 +205,7 @@ export const ptBr = {
         list: [
           'Monitoramento da saúde de pastagens por meio de dados de satélite (Sentinel-2);',
           'Análise de vigor vegetativo e sazonalidade via índices espectrais (NDVI, EVI);',
-          'Interação por inteligência artificial via WhatsApp, utilizando modelos de linguagem (Google Gemini);',
+          'Interação por inteligência artificial via WhatsApp, utilizando modelos de linguagem (Google Gemini e, como reserva, modelos abertos pelo Ollama);',
           'Acesso gratuito a dados e relatórios geoespaciais.'
         ]
       },
@@ -226,7 +227,7 @@ export const ptBr = {
       {
         title: '5. Propriedade Intelectual',
         paragraphs: [
-          'O código-fonte do Pasto Legal é distribuído sob licença MIT, conforme disponibilizado em repositório público. Contudo, a marca "Pasto Legal", seus elementos visuais, logotipos e identidade visual são de titularidade da UFG e do LAPIG, sendo vedada sua reprodução sem autorização prévia.',
+          'O código-fonte do assistente Pasto Legal é distribuído sob a licença GPL-3.0, e o deste site sob a licença MIT, ambos em repositórios públicos. Contudo, a marca "Pasto Legal", seus elementos visuais, logotipos e identidade visual são de titularidade da UFG e do LAPIG, sendo vedada sua reprodução sem autorização prévia.',
           'Os dados geoespaciais utilizados são provenientes de fontes públicas (Programa Copernicus/ESA) e estão sujeitos às respectivas licenças de uso.'
         ]
       },
@@ -312,6 +313,7 @@ export const ptBr = {
         paragraphs: ['Os dados pessoais poderão ser compartilhados com:'],
         list: [
           'Google (Gemini API): as mensagens enviadas ao bot são processadas pela API do Google Gemini para geração de respostas. O Google atua como operador de dados, sujeito aos seus próprios termos de privacidade;',
+          'Ollama: quando o Google Gemini não está disponível, as mensagens podem ser processadas por modelos abertos executados pelo serviço Ollama. O Ollama atua como operador de dados, sujeito aos seus próprios termos de privacidade;',
           'Provedores de infraestrutura: serviços de hospedagem e armazenamento em nuvem necessários à operação da plataforma;',
           'Parceiros institucionais (iCS, Solved): dados agregados e anonimizados para fins de relatórios de impacto.'
         ],
@@ -367,7 +369,7 @@ export const ptBr = {
       },
       {
         title: '10. Transferência Internacional',
-        paragraphs: ['Os dados pessoais poderão ser transferidos para servidores localizados fora do Brasil, em conformidade com o art. 33 da LGPD, especialmente para processamento pela API do Google Gemini. Nesses casos, são adotadas salvaguardas contratuais e técnicas para garantir nível de proteção compatível com a legislação brasileira.']
+        paragraphs: ['Os dados pessoais poderão ser transferidos para servidores localizados fora do Brasil, em conformidade com o art. 33 da LGPD, especialmente para processamento pelos serviços de inteligência artificial (Google Gemini e Ollama). Nesses casos, são adotadas salvaguardas contratuais e técnicas para garantir nível de proteção compatível com a legislação brasileira.']
       },
       {
         title: '11. Menores de Idade',
@@ -438,8 +440,8 @@ export const ptBr = {
     team: {
       tag: 'Equipe',
       title: 'Quem faz o Pasto Legal',
-      p1: 'O projeto é desenvolvido e mantido pelo Laboratório de Sensoriamento Remoto e Geoprocessamento (LAPIG), vinculado ao Instituto de Estudos Socioambientais (IESA) da Universidade Federal de Goiás (UFG) e pela Solved - Soluções em Geoinformação.',
-      p2: 'Nossa equipe multidisciplinar reúne pesquisadores, engenheiros e estudantes das áreas de sensoriamento remoto, ciências ambientais, ciência da computação, agronomia, zootecnia, inteligência artificial e ciências ambientais.',
+      p1: 'O projeto é desenvolvido e mantido pelo Laboratório de Processamento de Imagens e Geoprocessamento (LAPIG), vinculado ao Instituto de Estudos Socioambientais (IESA) da Universidade Federal de Goiás (UFG) e pela Solved - Soluções em Geoinformação.',
+      p2: 'Nossa equipe multidisciplinar reúne pesquisadores, engenheiros e estudantes das áreas de sensoriamento remoto, ciências ambientais, ciência da computação, agronomia, zootecnia, e inteligência artificial.',
       groups: [
         {
           title: 'Coordenação Geral',

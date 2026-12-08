@@ -1,9 +1,6 @@
+/* Celular reto: a inclinação 3D deixava a print da conversa com cara de distorcida */
 .phone-wrapper {
-  transform: perspective(1000px) rotateY(-8deg) rotateX(3deg);
-  transition: transform 0.6s ease;
-}
-.phone-wrapper:hover {
-  transform: perspective(1000px) rotateY(-3deg) rotateX(1deg);
+  position: relative;
 }
 
 .orbit-ring {

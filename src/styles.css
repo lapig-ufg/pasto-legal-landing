@@ -435,31 +435,7 @@ html[data-theme="light"] .glass-fallback {
 }
 
 /* ═══════ THEME TRANSITION ═══════ */
-html[data-theme="light"] .phone-frame {
-  box-shadow:
-    0 25px 80px rgba(0, 0, 0, 0.15),
-    0 0 0 1px rgba(0, 0, 0, 0.08),
-    inset 0 0 0 1px rgba(0, 0, 0, 0.05);
-}
-
-/* ═══════ PHONE MOCKUP — LIGHT MODE ═══════ */
-html[data-theme="light"] .phone-screen {
-  background: #efeae2;
-}
-html[data-theme="light"] .whatsapp-chat {
-  background: #efeae2;
-}
-html[data-theme="light"] .msg.sent {
-  background: #d9fdd3;
-  color: #111b21;
-}
-html[data-theme="light"] .msg.received {
-  background: #ffffff;
-  color: #111b21;
-}
-html[data-theme="light"] .msg-time {
-  color: rgba(0, 0, 0, 0.62);
-}
+/* As cores do celular nos dois temas ficam em phone-mockup.component.ts */
 /* ═══════ ACESSIBILIDADE ═══════ */
 /* Foco visível para quem navega pelo teclado */
 :focus-visible {
